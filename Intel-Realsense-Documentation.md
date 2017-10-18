@@ -6,4 +6,4 @@
 
 [Realsense build tutorial](http://wiki.ros.org/realsense_camera/Tutorials/Building_from_Sources)
 
-*ERROR*: Invoking "make -j4 -l4" failed
+__ERROR__: Invoking "make -j4 -l4" failed
