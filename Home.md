@@ -1,1 +1,1 @@
-Welcome to the satyrnox wiki!
+The SatyrNox project is a Human-Robot Interaction research group that creates fuzzy robots with the goal of creating a natural interaction between 
