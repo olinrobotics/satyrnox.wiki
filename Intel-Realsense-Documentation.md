@@ -6,4 +6,6 @@
 
 [Realsense build tutorial](http://wiki.ros.org/realsense_camera/Tutorials/Building_from_Sources)
 
+[Basic Realsense example getting video from camera](https://github.com/IntelRealSense/librealsense/blob/master/doc/stepbystep/getting_started_with_openCV.md)
+
 __ERROR__: Invoking "make -j4 -l4" failed
