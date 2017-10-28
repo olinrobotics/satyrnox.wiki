@@ -8,6 +8,12 @@ Also, this seems important for how to get opencv working -> https://docs.opencv.
 
 10-27-2017
 
-I read through the tutorial for using opencv for facial recognition. I feel like I sort of understand how the code works. The next step is to stumble my way through trying to implement this code with a webcam. I will likely be asking Sophia or Prava for help getting this to work correctly. I've also been able to get opencv working with python on my computer. :D
+I read through the tutorial for using opencv for facial recognition. I feel like I sort of understand how the code works. The next step is to stumble my way through trying to implement this code with a webcam. I will likely be asking Sophia or Prava for help getting this to work correctly. I've also been able to get opencv working with python on my computer. :dagger: 
+
+-Ever
+
+10-28-2017
+
+I tested the code I had for facial recognition on some photos and it worked! I went on to a tutorial that details how to implement similar code using a webcam as the input. --> https://realpython.com/blog/python/face-detection-in-python-using-a-webcam/ That also worked! This code can detect faces using my computer's webcam, although it is currently returning some false positives. The next step is to figure out smile detection.
 
 -Ever
