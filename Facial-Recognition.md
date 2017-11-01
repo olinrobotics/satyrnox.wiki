@@ -17,3 +17,15 @@ I read through the tutorial for using opencv for facial recognition. I feel like
 I tested the code I had for facial recognition on some photos and it worked! I went on to a tutorial that details how to implement similar code using a webcam as the input. --> https://realpython.com/blog/python/face-detection-in-python-using-a-webcam/ That also worked! This code can detect faces using my computer's webcam, although it is currently returning some false positives. The next steps are to figure out smile detection, and get the code to return less false positives.
 
 -Ever
+
+11-01-2017
+
+I am playing around with the "scalefactor" and other values that are arbitrarily set in the code. The scale factor supposedly corresponds to how far away faces are. This value is meant to compensate for this. I noticed that a low scale factor made it easy for the program to detect my face at both close and long range, while a high scale factor makes it so that my face is detected only at long range (This doesn't extend the range though). The draw backs to a low scale factor are that it makes the program detect non face things as faces, and if it's too low the program begins to lag.
+
+"minNeighbors" seems to work similarly. It corresponds to how many objects the program can identify in one clump before it declares that a face is found. A low value seems to make the program more vulnerable to false positives (seeing faces that aren't there) and a high value seems to make the program a lot more rigid in classifying something as a face.
+
+"minSize" seems to make it so that the program detects more false positives with a lower value and it detects false negatives with a higher value. No faces are seen if the value is too high.
+
+Advice from Rocko: Keep in mind that a face does not all of a sudden not become a face. The program should recognize this and wait after it detects a face to determine if it's actually a face. Have a latency time. Also remember that if you want it to play peekaboo, you don't have to worry about far away faces. Make it have a threshold for how big or small a face should be.
+
+-Ever
