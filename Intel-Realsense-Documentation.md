@@ -9,3 +9,5 @@
 [Basic Realsense example getting video from camera](https://github.com/IntelRealSense/librealsense/blob/master/doc/stepbystep/getting_started_with_openCV.md)
 
 __ERROR__: Invoking "make -j4 -l4" failed
+
+[Installing Ubuntu 16 SDK](https://software.intel.com/sites/products/realsense/intro/getting_started.html)
