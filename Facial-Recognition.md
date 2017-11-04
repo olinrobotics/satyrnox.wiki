@@ -31,3 +31,13 @@ Advice from Rocko: Keep in mind that a face does not all of a sudden not become 
 My next steps should be to get some help intuitively understanding what the program is doing with the values I'm giving it and trying to optimize these values for my webcam. Then I might figure out how to implement a latency time.
 
 -Ever
+
+11-04-2017
+
+I found useful links about the tuning parameters:
+
+* [Recommended values for OpenCV detectMultiScale() parameters](https://stackoverflow.com/questions/20801015/recommended-values-for-opencv-detectmultiscale-parameters)
+
+* [minNeighbors](https://stackoverflow.com/questions/22249579/opencv-detectmultiscale-minneighbors-parameter)
+
+-Khang
