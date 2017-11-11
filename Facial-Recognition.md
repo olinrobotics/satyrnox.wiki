@@ -47,3 +47,9 @@ I found useful links about the tuning parameters:
 I went through the links posted with Prava and found out how the parameters work. scaleFactor makes the input smaller by a a set percentage. Since the facial recognition program only works on a set size of faces, this makes big faces small enough to be detectable by the program. minNeighbors determines how many iterations the program goes through to decide whether or not what it thought was a face originally is actually a face. If it goes through too few iterations, it will come up with many false positives, by if it goes through too many, it will come up with false negatives. The program has a certain size range for identifying faces. minSize is the smallest size it can identify as a face and maxSize is the largest size it can identify as a face.
 
 -Ever
+
+11-11-2017
+
+I found out that something really important in the code is "anterior." This variable equals how many faces the program currently sees. For example, if the program sees one face, anterior will be equal to one. I've now used this to make it so that when the program changes anterior, it checks if anterior is more than zero. If it is, the program will print "Peekaboo!." The next step is to play around with the suggestion Rocko made involving a lag time for deciding that a recognized face is indeed a face.
+
+-Ever
