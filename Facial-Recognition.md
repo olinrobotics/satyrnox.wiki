@@ -53,3 +53,15 @@ I went through the links posted with Prava and found out how the parameters work
 I found out that something really important in the code is "anterior." This variable equals how many faces the program currently sees. For example, if the program sees one face, anterior will be equal to one. I've now used this to make it so that when the program changes anterior, it checks if anterior is more than zero. If it is, the program will print "Peekaboo!." The next step is to play around with the suggestion Rocko made involving a lag time for deciding that a recognized face is indeed a face.
 
 -Ever
+
+11-15-2017
+
+I have now git pushed the code from my laptop onto the satyrnox github repository. It should now be easily accessible for anyone who wants to download/modify it. Reminder for those who want to update it: Open the terminal, cd your way into the folder where you have your version saved. 
+Type "git add --all". 
+Then type "git commit -m "[insert message detailing what you changed here]".
+Last, type "git push origin Facial_Recognition-Ever"
+This will update the code on github to match what you've changed.
+
+Also, for communication between the python code and the arduino controls (to flail the arms around for Peekaboo) we will be using pyserial. To get pyserial, follow the instructions on this website: https://www.digitalocean.com/community/tutorials/how-to-install-python-3-and-set-up-a-local-programming-environment-on-ubuntu-16-04 until you get to "pip3 install package_name." Type "pip3 install pyserial" and you're done. You have now installed pyserial :)
+
+-Ever
