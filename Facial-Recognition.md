@@ -65,3 +65,9 @@ This will update the code on github to match what you've changed.
 Also, for communication between the python code and the arduino controls (to flail the arms around for Peekaboo) we will be using pyserial. To get pyserial, follow the instructions on this website: https://www.digitalocean.com/community/tutorials/how-to-install-python-3-and-set-up-a-local-programming-environment-on-ubuntu-16-04 until you get to "pip3 install package_name." Type "pip3 install pyserial" and you're done. You have now installed pyserial :)
 
 -Ever
+
+11/17/2017
+
+I have found out to develop code for the arduino, you need Arduino IDE. This is pretty easy to get your hands on, just follow the instructions here (assuming you are on a Linux operating system, like Ubuntu): https://www.arduino.cc/en/Guide/Linux#toc2. There's some information here on how to use pyserial to send information from the python program to the arduino: https://playground.arduino.cc/Interfacing/Python. The plan from here is to send a command from the python program to the arduino when the program has found a new face/ when peekaboo has been achieved.
+
+-Ever
