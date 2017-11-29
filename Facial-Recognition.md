@@ -79,3 +79,5 @@ sudo chmod a+rw /dev/ttyACM0
 This allowed me to run code on Arduino.
 Now, in order to learn how to run Arduino from python code, I have been trying to run this file from github,(https://gist.github.com/jreisstudio/4507236),that is the same as the Blink code, except it runs from a python code. Also, I learned that I can run this code from the command line by going to the folder that the file is in and typing:
 python ./(pythoncodename).py
+
+-Alli
