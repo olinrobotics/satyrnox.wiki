@@ -71,3 +71,11 @@ Also, for communication between the python code and the arduino controls (to fla
 I have found out to develop code for the arduino, you need Arduino IDE. This is pretty easy to get your hands on, just follow the instructions here (assuming you are on a Linux operating system, like Ubuntu): https://www.arduino.cc/en/Guide/Linux#toc2. There's some information here on how to use pyserial to send information from the python program to the arduino: https://playground.arduino.cc/Interfacing/Python. The plan from here is to send a command from the python program to the arduino when the program has found a new face/ when peekaboo has been achieved.
 
 -Ever
+
+11/29/2017
+
+Today I worked on setting up the Arduino so that it would respond to commands from python code. I downloaded Arduino IDE from Ever's previous entry- make sure to download the 64bit file! I then tried running a basic example code file, Blink, but it wasn't working because I needed to change the permission of the port. To do this, first I went to Tools>Port and found out the port that the Arduino was connected to (mine was /dev/ttyACM0). Next, I opened the command line and typed:
+sudo chmod a+rw /dev/ttyACM0
+This allowed me to run code on Arduino.
+Now, in order to learn how to run Arduino from python code, I have been trying to run this file from github,(https://gist.github.com/jreisstudio/4507236),that is the same as the Blink code, except it runs from a python code. Also, I learned that I can run this code from the command line by going to the folder that the file is in and typing:
+python ./(pythoncodename).py
