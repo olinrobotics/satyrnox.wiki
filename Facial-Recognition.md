@@ -77,7 +77,21 @@ I have found out to develop code for the arduino, you need Arduino IDE. This is 
 Today I worked on setting up the Arduino so that it would respond to commands from python code. I downloaded Arduino IDE from Ever's previous entry- make sure to download the 64bit file! I then tried running a basic example code file, Blink, but it wasn't working because I needed to change the permission of the port. To do this, first I went to Tools>Port and found out the port that the Arduino was connected to (mine was /dev/ttyACM0). Next, I opened the command line and typed:
 sudo chmod a+rw /dev/ttyACM0
 This allowed me to run code on Arduino.
-Now, in order to learn how to run Arduino from python code, I have been trying to run this file from github,(https://gist.github.com/jreisstudio/4507236),that is the same as the Blink code, except it runs from a python code. Also, I learned that I can run this code from the command line by going to the folder that the file is in and typing:
+Now, in order to learn how to run Arduino from python code, I have been trying to run this file from github,(https://gist.github.com/jreisstudio/4507236) ,that is the same as the Blink code, except it runs from a python code. Also, I learned that I can run this code from the command line by going to the folder that the file is in and typing:
 python ./(pythoncodename).py
 
 -Alli
+
+12/2/2017 
+
+I used  some of the information that Alli posted before to get the Arduino running the basic "blink" code. Make sure to type "sudo chmod a+rw /dev/ttyACM0" into the terminal! I was having trouble uploading code before I typed that in.  I found some very promising tutorials on YouTube that show first how to send commands to the arduino, and then how to send them using pyserial. The links are down below.
+
+1. https://www.youtube.com/watch?annotation_id=annotation_267513919&feature=iv&src_vid=nG3s9Ya0btg&v=ts81ZTdY_DQ This is part 1 of a two part tutorial. This tutorial shows you how to write a program that you can run to be able to light up or turn off an LED when you send the command from your computer.
+
+2. https://www.youtube.com/watch?v=nG3s9Ya0btg This is part 2 of the tutorial. I think it should show how to write code in python that will communicate with the arduino. 
+
+The code I wrote from the first tutorial is here -> https://github.com/EverardoG/Webcam-Face-Detect/blob/master/blink_with_comands.ino. Run it using Arduino IDE and click on the button in the top right that looks like a magnifying glass. This is called the serial monitor. When you open it, make sure that you set the dropdown menu to "Newline" instead of "No line ending". Type "c1" and hit enter to turn on the built in LED on the arduino and type "c0" to turn it off.
+
+Our next steps should be to run through that second tutorial and get the on board LED to light up as a place holder for the robot playing peekaboo. Then we just need the code for the robot to wave its arms around.
+
+-Ever
