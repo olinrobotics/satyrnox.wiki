@@ -95,3 +95,5 @@ The code I wrote from the first tutorial is here -> https://github.com/EverardoG
 Our next steps should be to run through that second tutorial and get the on board LED to light up as a place holder for the robot playing peekaboo. Then we just need the code for the robot to wave its arms around.
 
 -Ever
+
+https://www.youtube.com/watch?v=3N4LsUh49Xo
