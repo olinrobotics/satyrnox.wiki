@@ -96,4 +96,10 @@ Our next steps should be to run through that second tutorial and get the on boar
 
 -Ever
 
-https://www.youtube.com/watch?v=3N4LsUh49Xo
+12-8-2017
+
+We have pyserial communication! The tutorials I posted before were useful for getting some understanding of how pyserial works but we weren't able to implement its code. It used commands that were only executable in Windows and we are programming in Linux (Ubuntu). "getch" and "kbhit" were the exclusive commands.
+
+However, this video ->https://www.youtube.com/watch?v=3N4LsUh49Xo does a wonderful job explaining how to get python and arduino to communicate. The only problem is that it's in Spanish. You can still copy down the code and get something working though. Essentially, the code on python sends a message to the Arduino to initialize and the Ardiunio sends a message back that it has initialized. Our next steps are to combine the facial recognition python script with Sabrina's arduino code.
+
+-Ever and Alli
