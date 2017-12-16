@@ -107,7 +107,7 @@ However, this video ->https://www.youtube.com/watch?v=3N4LsUh49Xo does a wonderf
 12-16-2017
 
 We did a thing?! We have finally created code for python that can communicate with the arduino that can make the arduino flash when a face is recognized. 
-So, what we did was that we took the code we had for facial recognition -if a face is recognized, the happiness_index is set to 1, if not it's set to 0- and we sent a string to the arduino for each of these states. We then had the arduino read the strings. If the length of the string is equal to 9 (the length of the word 'happiness'), then the light blinks. Else, the LED is off. 
+So, what we did was that we took the code we had for facial recognition -if a face is recognized, the happiness_index is set to 1, if not it's set to 0- and we sent a string to the arduino for each of these states. We then had the arduino read the strings. If the length of the string is equal to 9 (the length of the word 'happiness'), then the light blinks. Else, the LED is off. All of the code is here for now: https://github.com/EverardoG/Webcam-Face-Detect. Peekaboo.py is the python peekaboo code and arduino_peekabo.ino
 
 This is really exciting :)  
 
