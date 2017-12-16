@@ -103,3 +103,12 @@ We have pyserial communication! The tutorials I posted before were useful for ge
 However, this video ->https://www.youtube.com/watch?v=3N4LsUh49Xo does a wonderful job explaining how to get python and arduino to communicate. The only problem is that it's in Spanish. You can still copy down the code and get something working though. Essentially, the code on python sends a message to the Arduino to initialize and the Ardiunio sends a message back that it has initialized. Our next steps are to combine the facial recognition python script with Sabrina's arduino code.
 
 -Ever and Alli
+
+12-16-2017
+
+We did a thing?! We have finally created code for python that can communicate with the arduino that can make the arduino flash when a face is recognized. 
+So, what we did was that we took the code we had for facial recognition -if a face is recognized, the happiness_index is set to 1, if not it's set to 0- and we sent a string to the arduino for each of these states. We then had the arduino read the strings. If the length of the string is equal to 9 (the length of the word 'happiness'), then the light blinks. Else, the LED is off. 
+
+This is really exciting :)  
+
+-Ever and Alli
